@@ -29,3 +29,7 @@ all_squash：不论NFS客户端连接服务端时使用什么用户，对服务�
 anonuid：匿名用户的UID值，通常是nobody或nfsnobody，可以在此处自行设定；
 anongid：匿名用户的GID值。
 ```
+3. 重启NFS服务
+```
+sudo service nfs-kernel-server restart
+```
