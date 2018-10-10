@@ -1,4 +1,9 @@
-# 备忘
+# 备忘路径
 * 配置nfs服务文件地址`/etc/exports`
+
+# 备忘指令
 * 重启nfs服务器 `$ sudo  service nfs-kernel-server restart`
-* 查看已声明的可被挂载的文件夹 `$ showmount -e`
+* 查看服务器中已声明的可被挂载的文件夹 `$ showmount -e`
+* 挂载nfs `$ sudo mount -t nfs 192.168.1.1:/nfs/test /mnt/nfs/test`
+* 取消挂载 `$ umount Folder`
+* 查看挂载情况 `$ mount | grep nfs`
