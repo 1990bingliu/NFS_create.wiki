@@ -1,4 +1,4 @@
-#、NFS是什么
+# NFS是什么
 NFS：Network File System（网络文件系统），NFS只是一种文件系统，本身并没有传输功能，是基于RPC协议实现的，为C/S架构。也就是说，NFS也只是文件系统而已，与jffs2,yaffs,ext4等是一类东西。但是NFS的特殊之处在于，它可以通过网络来挂载，而不用烧写到设备上。
 
 # NFS 在Ubuntu的安装
