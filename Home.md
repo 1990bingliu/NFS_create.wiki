@@ -33,3 +33,27 @@ anongid：匿名用户的GID值。
 ```
 sudo service nfs-kernel-server restart
 ```
+4.  客户段挂着NFS
+```
+$ sudo mount -t nfs 192.168.1.1:/nfs-folder/test /mnt/test
+```
+如出现如下问题
+```
+mount: wrong fs type, bad option, bad superblock on 10.24.21.143:/mnt,
+       missing codepage or helper program, or other error
+       (for several filesystems (e.g. nfs, cifs) you might
+       need a /sbin/mount.<type> helper program)
+
+       In some cases useful info is found in syslog - try
+       dmesg | tail or so.
+```
+则，需要先安装`nfs-common`
+```
+ sudo apt-get install nfs-common
+```
+安装完成后，可使用`$ showmount -e [serverIP] ` 查看一下远程服务器中，可一挂载的目录
+
+5. 查看一下挂载情况
+```
+$ mount | grep nfs // 如果成功，能够看到挂载的信息
+```
