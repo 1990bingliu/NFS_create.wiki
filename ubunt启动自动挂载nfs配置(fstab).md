@@ -13,7 +13,7 @@ UUID=xxx       none     swap         sw                 0          2
 ```
 mount -a
 ```
-
+立即生效fstab配置
 
 设备文件名称
   可以是设备文件名称（即/dev/xxx），也可以是设备的label或uuid。建议用设备文件名称
